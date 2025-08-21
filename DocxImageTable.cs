@@ -149,7 +149,7 @@ public  class DocxImageTable
         r.AppendChild(new DocumentFormat.OpenXml.Wordprocessing.Drawing(drawing));
     }
 
-    private ImagePartType ObterTipoImagem(string path)
+    private PartTypeInfo ObterTipoImagem(string path)
     {
         var ext = (Path.GetExtension(path) ?? "").ToLowerInvariant();
         return ext switch
