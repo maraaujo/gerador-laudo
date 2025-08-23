@@ -58,4 +58,4 @@ docxImageTable.InserirTabelaDeImagensInPlace(
 
 Console.WriteLine("Gerado em: " + outputPath);
 
-Console.WriteLine("Gerado em: " + outputPath);
+
